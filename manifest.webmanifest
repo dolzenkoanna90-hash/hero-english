@@ -1,0 +1,25 @@
+{
+  "id": "/hero-english/",
+  "name": "Hero English — английский репетитор",
+  "short_name": "Hero English",
+  "lang": "ru",
+  "start_url": "/hero-english/",
+  "scope": "/hero-english/",
+  "display": "standalone",
+  "background_color": "#172746",
+  "theme_color": "#6731cf",
+  "icons": [
+    {
+      "src": "hero-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "hero-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
